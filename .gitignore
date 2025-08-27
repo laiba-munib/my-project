@@ -1,0 +1,11 @@
+# Ignore compiled objects and binaries
+2 *.o
+3 *. out
+4 *. exe
+5
+6 # Ignore build folder
+7 /build/
+8
+9 # Ignore logs and editor backup files
+10 *. log
+11 *. swp
