@@ -129,88 +129,88 @@ int main(void)
   /* USER CODE BEGIN WHILE */
   while (1)
   {
-    // /* USER CODE END WHILE */
-    // char message[] = "Hello World!\r\n";
-    // HAL_UART_Transmit(&huart2, (uint8_t*)message, strlen(message), HAL_MAX_DELAY);
-    // HAL_Delay(1000); //Task0
+    /* USER CODE END WHILE */
+    char message[] = "Hello World!\r\n";
+    HAL_UART_Transmit(&huart2, (uint8_t*)message, strlen(message), HAL_MAX_DELAY);
+    HAL_Delay(1000); //Task0
 
-    // int x = 42;
-    // float y = 3.14;
-    // myPrintf("Value of x = %d, y = %.2f\r\n", x, y);
-    // HAL_Delay(1000); //Task1
+    int x = 42;
+    float y = 3.14;
+    myPrintf("Value of x = %d, y = %.2f\r\n", x, y);
+    HAL_Delay(1000); //Task1
 
-    // int a = 2, b = 3;
-    // int LHS, RHS;
-    // LHS = (a + b) * (a + b);
-    // RHS = (a * a) + (b * b) + (2 * a * b);
+    int a = 2, b = 3;
+    int LHS, RHS;
+    LHS = (a + b) * (a + b);
+    RHS = (a * a) + (b * b) + (2 * a * b);
 
-    // myPrintf("a = %d, b = %d\r\n", a, b);
-    // myPrintf("LHS: %d\r\n", LHS);
-    // myPrintf("RHS: %d\r\n", RHS);
+    myPrintf("a = %d, b = %d\r\n", a, b);
+    myPrintf("LHS: %d\r\n", LHS);
+    myPrintf("RHS: %d\r\n", RHS);
 
-    // if (LHS == RHS) {
-    //     myPrintf("Identity Verified: Yes\r\n");
-    // } else {
-    //     myPrintf("Identity Verified: No\r\n");
-    // }
+    if (LHS == RHS) {
+        myPrintf("Identity Verified: Yes\r\n");
+    } else {
+        myPrintf("Identity Verified: No\r\n");
+    }
 
-    // HAL_Delay(1000); //Task2
+    HAL_Delay(1000); //Task2
     
-    // // Encrypt
-    // i = 0;
-    // while (str[i] != '\0')
-    // {
-    //     encrypted[i] = str[i] + shift;
-    //     i++;
-    // }
-    // encrypted[i] = '\0';   // null terminate
+    // Encrypt
+    i = 0;
+    while (str[i] != '\0')
+    {
+        encrypted[i] = str[i] + shift;
+        i++;
+    }
+    encrypted[i] = '\0';   // null terminate
 
-    // // Decrypt
-    // i = 0;
-    // while (encrypted[i] != '\0')
-    // {
-    //     decrypted[i] = encrypted[i] - shift;
-    //     i++;
-    // }
-    // decrypted[i] = '\0';   // null terminate
+    // Decrypt
+    i = 0;
+    while (encrypted[i] != '\0')
+    {
+        decrypted[i] = encrypted[i] - shift;
+        i++;
+    }
+    decrypted[i] = '\0';   // null terminate
 
-    // // Print results
-    // myPrintf("Original: %s\r\n", str);
-    // myPrintf("Encrypted: %s\r\n", encrypted);
-    // myPrintf("Decrypted: %s\r\n", decrypted);
+    // Print results
+    myPrintf("Original: %s\r\n", str);
+    myPrintf("Encrypted: %s\r\n", encrypted);
+    myPrintf("Decrypted: %s\r\n", decrypted);
 
-    // HAL_Delay(2000);  //Task3
+    HAL_Delay(2000);  //Task3
 
-    // // (a) Declare two 2 × 2 matrices, A and B, with predefined integer values.
-    // int A[2][2] = { {1, 2}, {3, 4} };
-    // int B[2][2] = { {5, 6}, {7, 8} };
-    // int C[2][2] = {0};  // Result matrix initialized to 0
+    // (a) Declare two 2 × 2 matrices, A and B, with predefined integer values.
+    int A[2][2] = { {1, 2}, {3, 4} };
+    int B[2][2] = { {5, 6}, {7, 8} };
+    int C[2][2] = {0};  // Result matrix initialized to 0
 
-    // // (b) Multiply the matrices using nested loops and store the result in matrix C.
-    // for (int i = 0; i < 2; i++) {
-    //     for (int j = 0; j < 2; j++) {
-    //         C[i][j] = 0;
-    //         for (int k = 0; k < 2; k++) {
-    //             C[i][j] += A[i][k] * B[k][j];
-    //         }
-    //     }
-    // }
+    // (b) Multiply the matrices using nested loops and store the result in matrix C.
+    for (int i = 0; i < 2; i++) {
+        for (int j = 0; j < 2; j++) {
+            C[i][j] = 0;
+            for (int k = 0; k < 2; k++) {
+                C[i][j] += A[i][k] * B[k][j];
+            }
+        }
+    }
 
-    // // (c) Print all three matrices: A, B, and the resultant C.
-    // myPrintf("Matrix A:\r\n");
-    // for (int i = 0; i < 2; i++) {
-    //     myPrintf("%d %d\r\n", A[i][0], A[i][1]);
-    // }
-    // myPrintf("Matrix B:\r\n");
-    // for (int i = 0; i < 2; i++) {
-    //     myPrintf("%d %d\r\n", B[i][0], B[i][1]);
-    // }
-    // myPrintf("Matrix C (A*B):\r\n");
-    // for (int i = 0; i < 2; i++) {
-    //     myPrintf("%d %d\r\n", C[i][0], C[i][1]);
-    // }
+    // (c) Print all three matrices: A, B, and the resultant C.
+    myPrintf("Matrix A:\r\n");
+    for (int i = 0; i < 2; i++) {
+        myPrintf("%d %d\r\n", A[i][0], A[i][1]);
+    }
+    myPrintf("Matrix B:\r\n");
+    for (int i = 0; i < 2; i++) {
+        myPrintf("%d %d\r\n", B[i][0], B[i][1]);
+    }
+    myPrintf("Matrix C (A*B):\r\n");
+    for (int i = 0; i < 2; i++) {
+        myPrintf("%d %d\r\n", C[i][0], C[i][1]);
+    }
 
-    // HAL_Delay(2000); // TASK4
+    HAL_Delay(2000); // TASK4
 
     int num, hundreds, tens, units, sum;
 
